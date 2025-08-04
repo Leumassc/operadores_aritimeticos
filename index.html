@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores Aritiméticos</title>
+
+
+
+    <script>
+
+        
+        var numero1 = prompt("Digite o primeiro número:"); // Solicita ao usuário o primeiro número
+        numero1 = parseFloat(numero1); // Converte o valor para um número de ponto flutuante
+        
+        var numero2 = prompt("Digite o segundo número:"); // Solicita ao usuário o segundo número
+        numero2 = parseFloat(numero2); // Converte o valor para um número de ponto
+
+        document.write("A soma entre "+ numero1 +" e "+ numero2 +" é: " + (numero1 + numero2)  + "<br /> <br />"); // Adição
+        
+        document.write("A subtração entre "+ numero1 +" e "+ numero2 +" é: " + (numero1 - numero2)  + "<br /> <br />"); // Subtração
+       
+        document.write("A multiplicação entre "+ numero1 +" e "+ numero2 +" é: " + (numero1 * numero2)  + "<br /> <br />"); // Multiplicação
+        
+        document.write("A divisão entre "+ numero1 +" e "+ numero2 +" é: " + (numero1 / numero2)  + "<br /> <br />"); // Divisão
+        
+        document.write("O resto da divisão entre "+ numero1 +" e "+ numero2 +" é: " + (numero1 % numero2)  + "<br /> <br />"); // Módulo
+        
+        document.write('O incremento de ' + numero1 + ' é: ' + (++numero1) + "<br /> <br />"); // Incremento
+       
+        document.write('O decremento de ' + numero2 + ' é: ' + (--numero2) + "<br /> <br />"); // Decremento
+        
+        //O incremento e o decremento são feitos antes da variável, ou seja, o valor é alterado antes de ser utilizado na operação.
+        
+        //O incremento e o decremento podem ser feitos também depois da variável, mas nesse caso o valor é alterado depois de ser utilizado na operação.
+        
+        //Exemplo: 
+        document.write('O incremento de ' + numero1 + ' é: ' + (numero1++) + "<br />"); // Incremento pós-fixado
+        
+        document.write(numero1 + "<br />"); // Mostra o valor atualizado de numero1
+        
+
+        //var teste = 10;
+        //teste = teste + 5;
+        //teste += 5;
+        //teste -= 2;
+        //teste *= 3;
+        //teste /= 2;
+        //teste %= 3; // Módulo
+        //document.write(teste + "<br />")
+
+
+
+
+    </script>
+
+
+
+    </head>
+    
+    <body>
+
+    </body>
+    
+    </html>
